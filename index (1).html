@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Spotlight — Media Marketing Agency | Social, Content &amp; Paid That Converts</title>
+<meta name="description" content="Spotlight is a full-service media marketing agency specializing in social media management, content production, and paid advertising built to convert — not just impress.">
+<meta name="theme-color" content="#0A0A0D">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Spotlight — Media Marketing Agency">
+<meta property="og:description" content="We turn brands into the thing everyone's talking about — through social, content and paid media built to convert.">
+<meta property="og:type" content="website">
+
+<!-- Schema.org structured data for search authority -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MarketingAgency",
+  "name": "Spotlight",
+  "description": "Full-service media marketing agency offering social media management, content production, paid advertising and brand strategy.",
+  "areaServed": "Worldwide",
+  "priceRange": "$$",
+  "sameAs": []
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --void: #0A0A0D;
+    --stage: #15151B;
+    --stage-2: #1C1C24;
+    --line: #2A2A34;
+    --paper: #F4F3ED;
+    --dim: #92929E;
+    --spot: #E8FF3D;
+    --spot-dim: #9CA82A;
+    --pop: #FF3DAE;
+    --display: 'Anton', sans-serif;
+    --body: 'Space Grotesk', sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+    --container: 1180px;
+    --radius: 14px;
+  }
+
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; }
+  }
+
+  body{
+    background:var(--void);
+    color:var(--paper);
+    font-family:var(--body);
+    line-height:1.5;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  img{ max-width:100%; display:block; }
+  a{ color:inherit; text-decoration:none; }
+  ul{ list-style:none; }
+  button{ font-family:inherit; cursor:pointer; }
+
+  ::selection{ background:var(--spot); color:var(--void); }
+
+  a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
+    outline:2px solid var(--spot);
+    outline-offset:3px;
+    border-radius:4px;
+  }
+
+  .wrap{ max-width:var(--container); margin:0 auto; padding:0 24px; }
+
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--spot);
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:'';
+    width:7px; height:7px;
+    background:var(--spot);
+    border-radius:50%;
+    box-shadow:0 0 8px var(--spot);
+  }
+
+  h1,h2,h3{ font-family:var(--display); text-transform:uppercase; letter-spacing:0.01em; line-height:0.98; }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:rgba(10,10,13,0.72);
+    backdrop-filter:blur(14px) saturate(140%);
+    -webkit-backdrop-filter:blur(14px) saturate(140%);
+    border-bottom:1px solid var(--line);
+  }
+  nav.wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    height:76px;
+  }
+  .logo{
+    display:flex; align-items:center; gap:9px;
+    font-family:var(--display);
+    font-size:22px;
+    letter-spacing:0.02em;
+    text-transform:uppercase;
+  }
+  .logo .dot{
+    width:9px; height:9px; border-radius:50%;
+    background:var(--spot);
+    box-shadow:0 0 10px 2px var(--spot);
+  }
+  .nav-links{ display:flex; align-items:center; gap:38px; }
+  .nav-links a{
+    font-size:14px; font-weight:500; color:var(--dim);
+    transition:color .2s ease;
+    position:relative;
+  }
+  .nav-links a:hover{ color:var(--paper); }
+  .nav-links a::after{
+    content:''; position:absolute; left:0; bottom:-6px;
+    width:0; height:1px; background:var(--spot);
+    transition:width .25s ease;
+  }
+  .nav-links a:hover::after{ width:100%; }
+
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    font-family:var(--body); font-weight:600; font-size:14px;
+    padding:13px 26px;
+    border-radius:100px;
+    border:1px solid transparent;
+    transition:transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{
+    background:var(--spot); color:var(--void);
+  }
+  .btn-primary:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 26px -6px rgba(232,255,61,0.55);
+  }
+  .btn-ghost{
+    border-color:var(--line); color:var(--paper); background:transparent;
+  }
+  .btn-ghost:hover{ border-color:var(--paper); }
+  .btn-block{ width:100%; }
+
+  .nav-cta{ display:flex; align-items:center; gap:14px; }
+
+  .burger{
+    display:none; background:none; border:none; width:34px; height:24px;
+    position:relative;
+  }
+  .burger span{
+    position:absolute; left:0; width:100%; height:2px; background:var(--paper);
+    transition:all .25s ease;
+  }
+  .burger span:nth-child(1){ top:0; }
+  .burger span:nth-child(2){ top:11px; }
+  .burger span:nth-child(3){ top:22px; }
+  .burger.open span:nth-child(1){ top:11px; transform:rotate(45deg); }
+  .burger.open span:nth-child(2){ opacity:0; }
+  .burger.open span:nth-child(3){ top:11px; transform:rotate(-45deg); }
+
+  .mobile-menu{
+    display:none;
+    position:fixed; inset:76px 0 0 0; z-index:99;
+    background:var(--void);
+    padding:32px 24px;
+    flex-direction:column; gap:26px;
+    transform:translateY(-12px);
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .25s ease, transform .25s ease;
+  }
+  .mobile-menu.active{ opacity:1; transform:translateY(0); pointer-events:auto; }
+  .mobile-menu a{ font-family:var(--display); font-size:28px; text-transform:uppercase; }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    min-height:100svh;
+    display:flex; align-items:center;
+    padding:150px 0 90px;
+    overflow:hidden;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(232,255,61,0.08), transparent 60%),
+      var(--void);
+  }
+  .hero-grid{
+    position:absolute; inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+    background-size:48px 48px;
+    mask-image:linear-gradient(to bottom, transparent, black 15%, black 70%, transparent);
+    pointer-events:none;
+  }
+  /* signature: cursor-tracked spotlight beam */
+  .spot-beam{
+    position:absolute; inset:0;
+    pointer-events:none;
+    background:radial-gradient(circle 320px at var(--mx,50%) var(--my,30%), rgba(232,255,61,0.14), transparent 70%);
+    transition:background .05s linear;
+  }
+  .hero-inner{ position:relative; z-index:2; }
+  .hero-inner .eyebrow{ margin-bottom:22px; }
+
+  .hero h1{
+    font-size:clamp(42px, 8.4vw, 104px);
+    color:var(--paper);
+    max-width:15ch;
+  }
+  .hero h1 .hl{
+    color:var(--void);
+    background:var(--spot);
+    padding:0 10px;
+    display:inline-block;
+    box-decoration-break:clone;
+    -webkit-box-decoration-break:clone;
+  }
+
+  .hero-sub{
+    margin-top:26px;
+    font-size:clamp(16px,2.1vw,19px);
+    color:var(--dim);
+    max-width:52ch;
+    font-weight:400;
+  }
+
+  .hero-cta{ display:flex; flex-wrap:wrap; gap:16px; margin-top:40px; }
+
+  .hero-trust{
+    margin-top:52px;
+    display:flex; align-items:center; gap:14px;
+    font-family:var(--mono); font-size:12.5px; color:var(--dim);
+    letter-spacing:0.02em;
+  }
+  .avatars{ display:flex; }
+  .avatars span{
+    width:30px; height:30px; border-radius:50%;
+    border:2px solid var(--void);
+    margin-left:-9px;
+    background:linear-gradient(135deg, var(--spot), var(--pop));
+  }
+  .avatars span:first-child{ margin-left:0; }
+
+  /* ---------- MARQUEE TICKER ---------- */
+  .marquee{
+    position:relative;
+    background:var(--spot);
+    color:var(--void);
+    padding:16px 0;
+    overflow:hidden;
+    border-top:1px solid var(--void);
+    border-bottom:1px solid var(--void);
+  }
+  .marquee-track{
+    display:flex; width:max-content;
+    animation:scroll-left 32s linear infinite;
+  }
+  .marquee-track span{
+    font-family:var(--mono); font-weight:600; font-size:14px;
+    letter-spacing:0.05em; text-transform:uppercase;
+    padding:0 26px;
+    display:flex; align-items:center; gap:26px;
+    white-space:nowrap;
+  }
+  .marquee-track span::after{ content:'✦'; font-size:11px; }
+  @keyframes scroll-left{
+    from{ transform:translateX(0); }
+    to{ transform:translateX(-50%); }
+  }
+
+  /* ---------- SECTION SHELL ---------- */
+  section{ padding:120px 0; position:relative; }
+  .section-head{ max-width:640px; margin-bottom:64px; }
+  .section-head .eyebrow{ margin-bottom:18px; }
+  .section-head h2{
+    font-size:clamp(32px, 5vw, 52px);
+    color:var(--paper);
+  }
+  .section-head p{
+    margin-top:18px; color:var(--dim); font-size:17px; max-width:52ch;
+  }
+
+  /* reveal on scroll */
+  .reveal{ opacity:0; transform:translateY(28px); transition:opacity .7s ease, transform .7s ease; }
+  .reveal.visible{ opacity:1; transform:translateY(0); }
+
+  /* ---------- SERVICES ---------- */
+  .services-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    overflow:hidden;
+  }
+  .service-card{
+    background:var(--stage);
+    padding:38px 32px;
+    transition:background .25s ease;
+    position:relative;
+  }
+  .service-card:hover{ background:var(--stage-2); }
+  .service-card .icon{
+    width:46px; height:46px;
+    border-radius:10px;
+    background:rgba(232,255,61,0.1);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--spot);
+    font-family:var(--mono); font-weight:600; font-size:16px;
+    margin-bottom:26px;
+  }
+  .service-card h3{
+    font-family:var(--body); text-transform:none; letter-spacing:0;
+    font-size:20px; font-weight:700; color:var(--paper);
+    margin-bottom:10px; line-height:1.25;
+  }
+  .service-card .hook{
+    font-size:14.5px; color:var(--spot);
+    font-weight:600; margin-bottom:14px;
+  }
+  .service-card p{ color:var(--dim); font-size:14.5px; }
+
+  /* ---------- STATS ---------- */
+  .stats-band{
+    background:var(--stage);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .stats-band .wrap{
+    padding:80px 24px;
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:32px;
+  }
+  .stat{ text-align:left; }
+  .stat .num{
+    font-family:var(--display); font-size:clamp(38px,5vw,56px);
+    color:var(--spot); line-height:1;
+  }
+  .stat .label{
+    margin-top:12px; font-family:var(--mono); font-size:12.5px;
+    color:var(--dim); letter-spacing:0.04em; text-transform:uppercase;
+  }
+
+  /* ---------- PROCESS ---------- */
+  .process-list{ display:flex; flex-direction:column; }
+  .process-item{
+    display:grid; grid-template-columns:90px 1fr;
+    gap:32px; padding:34px 0;
+    border-top:1px solid var(--line);
+    align-items:start;
+  }
+  .process-item:last-child{ border-bottom:1px solid var(--line); }
+  .process-item .pnum{
+    font-family:var(--mono); font-size:15px; color:var(--spot-dim);
+  }
+  .process-item h3{
+    font-family:var(--body); text-transform:none; letter-spacing:0;
+    font-size:21px; font-weight:700; color:var(--paper); margin-bottom:8px;
+  }
+  .process-item p{ color:var(--dim); font-size:15px; max-width:60ch; }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testi-grid{ display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .testi-card{
+    background:var(--stage);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:36px;
+  }
+  .testi-card .quote{
+    font-size:18px; color:var(--paper); line-height:1.5; margin-bottom:24px;
+  }
+  .testi-who{ display:flex; align-items:center; gap:12px; }
+  .testi-who .av{
+    width:38px; height:38px; border-radius:50%;
+    background:linear-gradient(135deg, var(--pop), var(--spot));
+  }
+  .testi-who .name{ font-weight:700; font-size:14px; }
+  .testi-who .role{ font-size:13px; color:var(--dim); }
+
+  /* ---------- CTA BANNER ---------- */
+  .cta-banner{
+    background:var(--spot);
+    border-radius:24px;
+    padding:80px 48px;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .cta-banner::before{
+    content:''; position:absolute; inset:0;
+    background-image:radial-gradient(rgba(10,10,13,0.12) 1.5px, transparent 1.5px);
+    background-size:16px 16px;
+  }
+  .cta-banner h2{
+    position:relative; color:var(--void);
+    font-size:clamp(34px,6vw,64px);
+    max-width:16ch; margin:0 auto;
+  }
+  .cta-banner p{
+    position:relative; color:rgba(10,10,13,0.75);
+    margin-top:18px; font-size:17px;
+  }
+  .cta-banner .btn-primary{
+    position:relative; margin-top:34px;
+    background:var(--void); color:var(--spot);
+  }
+  .cta-banner .btn-primary:hover{ box-shadow:0 10px 30px -8px rgba(10,10,13,0.5); }
+
+  /* ---------- FOOTER ---------- */
+  footer{ border-top:1px solid var(--line); padding:70px 0 34px; }
+  .footer-top{
+    display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:40px;
+    padding-bottom:56px;
+  }
+  .footer-brand .logo{ margin-bottom:16px; }
+  .footer-brand p{ color:var(--dim); font-size:14.5px; max-width:34ch; }
+  .footer-col h4{
+    font-family:var(--mono); font-size:12px; letter-spacing:0.1em;
+    text-transform:uppercase; color:var(--dim); margin-bottom:18px;
+  }
+  .footer-col a{
+    display:block; font-size:14.5px; color:var(--paper);
+    margin-bottom:12px; opacity:0.85; transition:opacity .2s ease;
+  }
+  .footer-col a:hover{ opacity:1; color:var(--spot); }
+  .footer-bottom{
+    border-top:1px solid var(--line); padding-top:28px;
+    display:flex; justify-content:space-between; align-items:center;
+    font-family:var(--mono); font-size:12.5px; color:var(--dim);
+    flex-wrap:wrap; gap:14px;
+  }
+  .socials{ display:flex; gap:18px; }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 900px){
+    .services-grid{ grid-template-columns:repeat(2,1fr); }
+    .stats-band .wrap{ grid-template-columns:repeat(2,1fr); }
+    .testi-grid{ grid-template-columns:1fr; }
+    .footer-top{ grid-template-columns:1fr 1fr; }
+  }
+
+  @media (max-width: 720px){
+    .nav-links{ display:none; }
+    .nav-cta .btn-ghost{ display:none; }
+    .burger{ display:block; }
+    .mobile-menu{ display:flex; }
+
+    .hero{ padding:120px 0 60px; }
+    section{ padding:80px 0; }
+
+    .services-grid{ grid-template-columns:1fr; }
+    .stats-band .wrap{ grid-template-columns:1fr 1fr; gap:36px 20px; padding:56px 24px; }
+    .process-item{ grid-template-columns:1fr; gap:8px; }
+    .cta-banner{ padding:56px 26px; border-radius:18px; }
+    .footer-top{ grid-template-columns:1fr; gap:36px; }
+    .footer-bottom{ flex-direction:column; align-items:flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a href="#top" class="logo" aria-label="Spotlight home"><span class="dot"></span>Spotlight</a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-ghost">Log in</a>
+      <a href="#contact" class="btn btn-primary">Book a Call</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#results">Results</a>
+    <a href="#process">Process</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="btn btn-primary btn-block" style="margin-top:10px;">Book a Call</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="spot-beam" id="spotBeam" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <span class="eyebrow">Media Marketing Agency</span>
+      <h1>Stop blending in.<br>Start owning the <span class="hl">spotlight.</span></h1>
+      <p class="hero-sub">We turn brands into the thing everyone's talking about — through social media, content production, and paid media built to convert. Not just impress.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Book a Strategy Call</a>
+        <a href="#work" class="btn btn-ghost">See Our Work</a>
+      </div>
+      <div class="hero-trust">
+        <div class="avatars"><span></span><span></span><span></span><span></span></div>
+        <span>Trusted by 40+ brands across fashion, food &amp; tech</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Social Media Management</span><span>Content Production</span><span>Paid Advertising</span><span>Brand Strategy</span><span>Creator Partnerships</span>
+      <span>Social Media Management</span><span>Content Production</span><span>Paid Advertising</span><span>Brand Strategy</span><span>Creator Partnerships</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">What We Do</span>
+        <h2>One agency. Every channel that matters.</h2>
+        <p>No hand-offs between five different vendors. One team, one strategy, running across every screen your audience scrolls.</p>
+      </div>
+
+      <div class="services-grid reveal">
+        <div class="service-card">
+          <div class="icon">01</div>
+          <div class="hook">We don't just post. We program culture.</div>
+          <h3>Social Media Management</h3>
+          <p>Content calendars, community management, and growth strategy built around how your audience actually scrolls.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">02</div>
+          <div class="hook">Scroll-stopping, shot to convert.</div>
+          <h3>Content Production</h3>
+          <p>Photo, video, reels and UGC-style content produced fast, on-brand, and built for the platforms you're posting on.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">03</div>
+          <div class="hook">Every rupee tracked. Every click accountable.</div>
+          <h3>Paid Advertising</h3>
+          <p>Meta, Google and TikTok campaigns managed end-to-end, optimized weekly against real revenue — not impressions.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">04</div>
+          <div class="hook">Positioning that makes competitors nervous.</div>
+          <h3>Brand Strategy</h3>
+          <p>Messaging, identity and audience research that gives your brand a point of view worth following.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">05</div>
+          <div class="hook">Borrowed trust, built right.</div>
+          <h3>Creator Partnerships</h3>
+          <p>Creator sourcing, vetting and campaign management that feels native — not like an ad.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">06</div>
+          <div class="hook">No vanity metrics. Just what moves revenue.</div>
+          <h3>Analytics &amp; Reporting</h3>
+          <p>Live dashboards and monthly reporting that show exactly what's working — and what we're killing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section id="results" class="stats-band" style="padding:0;">
+    <div class="wrap">
+      <div class="stat reveal">
+        <div class="num">40+</div>
+        <div class="label">Brands Launched</div>
+      </div>
+      <div class="stat reveal">
+        <div class="num">3.2x</div>
+        <div class="label">Average ROAS</div>
+      </div>
+      <div class="stat reveal">
+        <div class="num">120M+</div>
+        <div class="label">Monthly Impressions Managed</div>
+      </div>
+      <div class="stat reveal">
+        <div class="num">94%</div>
+        <div class="label">Client Retention</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">How We Work</span>
+        <h2>Five steps. No guesswork.</h2>
+        <p>Every engagement follows the same disciplined process — so you always know what's happening and why.</p>
+      </div>
+      <div class="process-list reveal">
+        <div class="process-item">
+          <span class="pnum">01</span>
+          <div><h3>Discover</h3><p>We audit your brand, audience and competitors to find where the real opportunity is hiding.</p></div>
+        </div>
+        <div class="process-item">
+          <span class="pnum">02</span>
+          <div><h3>Strategize</h3><p>We build the roadmap: content pillars, channel mix, and the offer that gets people to stop scrolling.</p></div>
+        </div>
+        <div class="process-item">
+          <span class="pnum">03</span>
+          <div><h3>Create</h3><p>Our in-house team produces the content and campaigns — on brand, on schedule.</p></div>
+        </div>
+        <div class="process-item">
+          <span class="pnum">04</span>
+          <div><h3>Launch &amp; Optimize</h3><p>We go live, track everything, and refine weekly based on what the data says — not what we assumed.</p></div>
+        </div>
+        <div class="process-item">
+          <span class="pnum">05</span>
+          <div><h3>Scale</h3><p>Once something works, we double down — turning a winning campaign into a repeatable growth engine.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Client Results</span>
+        <h2>Don't take our word for it.</h2>
+        <p>Placeholder quotes below — swap in your real client testimonials before launch.</p>
+      </div>
+      <div class="testi-grid reveal">
+        <div class="testi-card">
+          <p class="quote">"Spotlight rebuilt our entire content engine in six weeks. Our engagement rate more than doubled and our ad spend finally has a return we can point to."</p>
+          <div class="testi-who">
+            <div class="av"></div>
+            <div><div class="name">Founder, DTC Fashion Brand</div><div class="role">Client since 2024</div></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <p class="quote">"What sold us was the reporting. We finally know exactly which content drives revenue instead of guessing based on likes."</p>
+          <div class="testi-who">
+            <div class="av"></div>
+            <div><div class="name">Marketing Lead, Food &amp; Bev Group</div><div class="role">Client since 2023</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-banner reveal">
+        <h2>Ready to steal the spotlight?</h2>
+        <p>Book a free 30-minute strategy call — no pitch deck, just a real look at where your brand can grow.</p>
+        <a href="mailto:hello@spotlightagency.com" class="btn btn-primary">Book Your Free Strategy Call</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#top" class="logo"><span class="dot"></span>Spotlight</a>
+        <p>A full-service media marketing agency helping brands own their category through social, content and paid media.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Agency</h4>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#work">Results</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#services">Social Media</a>
+        <a href="#services">Content Production</a>
+        <a href="#services">Paid Advertising</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:hello@spotlightagency.com">hello@spotlightagency.com</a>
+        <a href="tel:+10000000000">+1 (000) 000-0000</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Spotlight Agency. All rights reserved.</span>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile menu toggle
+  const burger = document.getElementById('burger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('active');
+    burger.classList.toggle('open', isOpen);
+    burger.setAttribute('aria-expanded', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileMenu.classList.remove('active');
+    burger.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }));
+
+  // Signature: cursor-tracked spotlight beam (with touch fallback = gentle auto drift)
+  const hero = document.getElementById('hero');
+  const beam = document.getElementById('spotBeam');
+  let usingPointer = window.matchMedia('(pointer: fine)').matches;
+
+  if (usingPointer && hero) {
+    hero.addEventListener('mousemove', (e) => {
+      const rect = hero.getBoundingClientRect();
+      const x = ((e.clientX - rect.left) / rect.width) * 100;
+      const y = ((e.clientY - rect.top) / rect.height) * 100;
+      beam.style.setProperty('--mx', x + '%');
+      beam.style.setProperty('--my', y + '%');
+    });
+  } else if (beam) {
+    // gentle ambient drift on touch devices
+    let t = 0;
+    const drift = () => {
+      t += 0.006;
+      const x = 50 + Math.sin(t) * 22;
+      const y = 24 + Math.cos(t * 0.8) * 10;
+      beam.style.setProperty('--mx', x + '%');
+      beam.style.setProperty('--my', y + '%');
+      requestAnimationFrame(drift);
+    };
+    requestAnimationFrame(drift);
+  }
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('visible'));
+  }
+</script>
+
+</body>
+</html>
